@@ -1,0 +1,17 @@
+{
+  "name": "WatchDocs — Engineer Workspace",
+  "short_name": "WatchDocs",
+  "description": "High-tech workspace for automation and network diagrams.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
