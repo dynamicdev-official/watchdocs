@@ -50,7 +50,7 @@ npm install -g pnpm
 
 ## 3. คัดลอกโค้ด + ติดตั้ง dependency
 
-1. กดปุ่ม **Download ZIP** ที่มุมขวาบนของ v0 (หรือ Connect GitHub)
+1. ดาวน์โหลดโค้ดจาก Repository ของคุณ (หรือ Clone ผ่าน Git)
 2. แตกไฟล์ลงโฟลเดอร์ที่ต้องการ เช่น `D:\projects\watchdocs`
 3. เปิด terminal ที่โฟลเดอร์นั้น แล้วรัน:
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { Inter, JetBrains_Mono, Sarabun, Prompt } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
+
 import { ThemeProvider } from "@/components/theme-provider"
 import { Toaster } from "@/components/ui/sonner"
 import "./globals.css"
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   title: "WatchDocs — Productivity & Network Workspace",
   description:
     "WatchDocs is a high-tech workspace for automation, document preview, fast notes, and network site survey diagrams.",
-  generator: "v0.app",
+  authors: [{ name: "dynamicdev_official" }],
   icons: {
     icon: [
       { url: '/favicon.ico' },
@@ -67,7 +67,7 @@ export default function RootLayout({
           {children}
           <Toaster />
         </ThemeProvider>
-        {process.env.NODE_ENV === "production" && <Analytics />}
+
       </body>
     </html>
   )
