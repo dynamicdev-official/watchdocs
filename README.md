@@ -3,8 +3,10 @@
 <!-- Organization Logo -->
 <img src="public/uploads/watchdocs.png" width="240" alt="WatchDocs logo">
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=B03A2E&center=true&vCenter=true&width=820&lines=👋+WatchDocs+%E2%80%94+Engineer+Workspace;Automation+%E2%80%A2+Preview+%E2%80%A2+Notes+%E2%80%A2+Diagram;Site+Survey+Tooling+for+Network+%26+CCTV" alt="WatchDocs banner"/></a>
+<!-- Tagline -->
+<h2>👋 WatchDocs — Engineer Workspace</h2>
+<strong>Automation • Preview • Notes • Diagram</strong><br>
+<em>Site Survey Tooling for Network & CCTV</em>
 
 <br>
 
